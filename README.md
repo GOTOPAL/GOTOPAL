@@ -10,9 +10,7 @@
 <br>
 <br>
 
-Büyük dil modelleriyle çalışan ürünler geliştiriyorum.
 
-<sub>Python &nbsp;·&nbsp; FastAPI &nbsp;·&nbsp; PostgreSQL &nbsp;·&nbsp; Qdrant &nbsp;·&nbsp; Docker</sub>
 
 <br>
 
